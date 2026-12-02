@@ -1,5 +1,11 @@
 /**
  * HEMOBIO UFPA — Simulação 3D de Compatibilidade Sanguínea (Sistema ABO e Fator Rh)
+ * Copyright (c) 2026 Renan Alexandre Melo de Almeida, Adrianny da Silva Lima,
+ * Camilli Gabrielli Melo de Freitas, Chrystian David Cruz Cruz,
+ * Jamyly da Silva dos Santos e Maria Luiza Pereira de Morais (HEMOBIO UFPA).
+ * Todos os direitos reservados (Licença Proprietária — ver arquivo LICENSE).
+ * Uso, cópia, modificação ou redistribuição proibidos sem autorização prévia por escrito.
+ *
  * Mostra em tempo real 3D o encontro molecular entre hemácias doadoras (com antígenos A, B e Rh)
  * e anticorpos do plasma receptor (Anti-A, Anti-B, Anti-Rh):
  *  - COMPATÍVEL (Bom): fluxo laminar saudável, anticorpos não se ligam às hemácias.

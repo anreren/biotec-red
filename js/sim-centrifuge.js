@@ -1,5 +1,11 @@
 /**
  * HEMOBIO UFPA — Simulação 3D de Centrifugação do Sangue
+ * Copyright (c) 2026 Renan Alexandre Melo de Almeida, Adrianny da Silva Lima,
+ * Camilli Gabrielli Melo de Freitas, Chrystian David Cruz Cruz,
+ * Jamyly da Silva dos Santos e Maria Luiza Pereira de Morais (HEMOBIO UFPA).
+ * Todos os direitos reservados (Licença Proprietária — ver arquivo LICENSE).
+ * Uso, cópia, modificação ou redistribuição proibidos sem autorização prévia por escrito.
+ *
  * Mostra a centrífuga refrigerada 3D em funcionamento (rotação real, tubos basculantes,
  * força centrífuga, estratificação progressiva por densidade) e, ao final, destaca o tubo
  * separado em modo macro 3D interativo com camadas clicáveis e modo "Expandir Camadas".

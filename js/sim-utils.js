@@ -1,5 +1,11 @@
 /**
  * HEMOBIO UFPA — Shared 3D Laboratory Utilities
+ * Copyright (c) 2026 Renan Alexandre Melo de Almeida, Adrianny da Silva Lima,
+ * Camilli Gabrielli Melo de Freitas, Chrystian David Cruz Cruz,
+ * Jamyly da Silva dos Santos e Maria Luiza Pereira de Morais (HEMOBIO UFPA).
+ * Todos os direitos reservados (Licença Proprietária — ver arquivo LICENSE).
+ * Uso, cópia, modificação ou redistribuição proibidos sem autorização prévia por escrito.
+ *
  * Procedural PBR lighting, smooth orbit/touch rig, realistic biological geometries
  * (Evans-Fung biconcave RBCs, Y-shaped antibodies, antigens, leukocytes, platelets).
  */
